@@ -1,4 +1,4 @@
-# Student Discipline Management System (SDMS)
+#Student Discipline Management System (SDMS)
 
 A full-stack discipline management system for school administration, designed to handle incidents, investigations, sanctions, suspensions, counselling, merits, behavioural reporting, and audit tracking across Nursery, Primary, and Secondary educational levels.
 
